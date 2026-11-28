@@ -19,34 +19,45 @@
 
 ## ~/sobre
 
-Estudante de Engenharia de Computação na UFRN, trabalhando com DevOps e infraestrutura. Hoje cuido dos ambientes de desenvolvimento, teste e produção com infraestrutura como código, das pipelines de CI/CD e do monitoramento das aplicações.
+Desenvolvedor Full Stack e estudante de Engenharia de Computação na UFRN. Trabalho com Python/Django e Angular, e também com Java e Spring Boot, levando cada funcionalidade do modelo de dados e das APIs até a interface e a forma como ela roda em produção.
 
-Antes disso, respondi pela infraestrutura que sustentava MVPs de startups e ambientes de pesquisa, onde professores, alunos e startups dependiam dos mesmos servidores. Estruturei um cluster Proxmox VE de cinco nós com ZFS e containers LXC, trazendo para dentro dele servidores que antes rodavam isolados, entre eles um com GPU NVIDIA dedicada à pesquisa, cujo passthrough precisou ser preservado sem derrubar o trabalho de quem usava. Para parar de configurar ambiente na mão, criei um template Debian com Docker, agente de monitoramento e limites de log já prontos: um ambiente novo passou a sair de um único clone, já monitorado.
+Foram dois anos como desenvolvedor na Logap, criando interfaces em Angular e APIs RESTful em Django integradas a bancos relacionais, integrando serviços distribuídos com GraphQL, gRPC e RabbitMQ, e sustentando sistemas em produção de clientes do setor público, com correção de bugs, otimização de performance e entregas em times ágeis.
 
-Implantei o Zabbix 7.0 LTS com Grafana por cima, num dashboard único com todos os nós lado a lado e alertas por e-mail. Foi por ele que apareceram problemas que ainda não davam sinal, como um container de produção perto de lotar o disco e o ZFS consumindo memória sem limite. Também entraram cofre de senhas com Vaultwarden, acompanhamento de disponibilidade com Uptime Kuma, acesso às aplicações pelo Nginx Proxy Manager com certificados automáticos, backups no Proxmox Backup Server e deploy dos MVPs por pipelines de CI/CD no GitLab. A parte menos visível foi revisar os acessos servidor por servidor, conferindo chaves SSH, credenciais e permissões, e migrando as senhas para o cofre.
+Em paralelo, quatro anos de Iniciação Científica do CNPq em IA aplicada à educação. Criei um bot educacional no Discord com uma API de PLN em FastAPI, depois um assistente educacional em Angular e Django hospedado na Google Cloud e integrado ao SIGAA, e por fim um agente com IA generativa e RAG que identifica as dificuldades de cada estudante e recomenda conteúdos de apoio. A pesquisa rendeu três artigos publicados.
 
-Cheguei na infraestrutura vindo do desenvolvimento: foram dois anos como desenvolvedor, com Angular no front, Django e Spring Boot no back, e sustentação de sistemas em produção de clientes do setor público. Em paralelo, quatro anos de Iniciação Científica do CNPq em IA aplicada à educação, onde criei um bot educacional no Discord e depois uma plataforma integrada ao SIGAA para avaliação contínua, usados por mais de 1000 estudantes e com três artigos publicados.
+Meu diferencial é a infraestrutura: fui responsável pelo ambiente da inPACTA, a incubadora de empresas da ECT/UFRN, que sustenta MVPs de startups e ambientes de pesquisa, com cluster Proxmox, containers Docker, pipelines de CI/CD no GitLab para o deploy dos MVPs e monitoramento com Zabbix e Grafana. Por isso escrevo código pensando em deploy, observabilidade e manutenção, e consigo investigar problemas que passam pela aplicação e pela infraestrutura ao mesmo tempo.
 
 ## ~/stack
 
 <div align="center">
 
-**Infraestrutura e DevOps**
+**Backend**
 
-<img src="https://skillicons.dev/icons?i=linux,debian,docker,gitlab,grafana&theme=dark" alt="Linux, Debian, Docker, GitLab, Grafana" />
-
-<img src="./assets/icons-infra.svg" alt="Proxmox VE, OpenZFS, LXC, Zabbix, Nginx Proxy Manager, Uptime Kuma, Vaultwarden" />
-
-**Backend e Dados**
-
-<img src="https://skillicons.dev/icons?i=java,spring,py,django,fastapi,postgres,redis,rabbitmq,graphql&theme=dark" alt="Java, Spring Boot, Python, Django, FastAPI, PostgreSQL, Redis, RabbitMQ, GraphQL" />
+<img src="https://skillicons.dev/icons?i=py,django,fastapi,java,spring,postgres,redis,rabbitmq,graphql&theme=dark" alt="Python, Django, FastAPI, Java, Spring Boot, PostgreSQL, Redis, RabbitMQ, GraphQL" />
 
 <img src="./assets/icons-backend.svg" alt="gRPC" />
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=angular,ts,react&theme=dark" alt="Angular, TypeScript, React" />
+<img src="https://skillicons.dev/icons?i=angular,ts,html,css,bootstrap,react&theme=dark" alt="Angular, TypeScript, HTML, CSS, Bootstrap, React" />
+
+**DevOps e Infraestrutura**
+
+<img src="https://skillicons.dev/icons?i=docker,gitlab,git,linux,grafana,gcp&theme=dark" alt="Docker, GitLab, Git, Linux, Grafana, Google Cloud" />
+
+<img src="./assets/icons-infra.svg" alt="Proxmox VE, OpenZFS, LXC, Zabbix, Nginx Proxy Manager, Uptime Kuma, Vaultwarden" />
 
 </div>
+
+## ~/projetos
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [assistentes-educacionais-com-ia](https://github.com/LucasSpinola/assistentes-educacionais-com-ia) | Trilha aberta, do zero ao avançado, para construir assistentes educacionais: PLN, Transformers, LLMs, RAG e agentes | Python, Jupyter |
+| [enem-llm-benchmark](https://github.com/LucasSpinola/enem-llm-benchmark) | Benchmark de LLMs gratuitos nas questões do ENEM, com acurácia por área e intervalos de confiança | Python, Gemini, Groq, OpenRouter |
+| [MonitorBot-API](https://github.com/LucasSpinola/MonitorBot-API) | API de PLN que apoia o bot educacional durante as aulas | FastAPI, spaCy |
+| [BotDiscord-Educacional](https://github.com/LucasSpinola/BotDiscord-Educacional) | Bot que ajuda professor e alunos de LOP com perguntas, quizzes e informações da turma | Python, discord.py |
+| [Web-application](https://github.com/LucasSpinola/Web-application) | Aplicação web de loja de carros | Django |
+| [task-hero-auto](https://github.com/LucasSpinola/task-hero-auto) | Automação de tarefas repetitivas de um jogo no Windows | Python |
 
 <img src="./assets/contato.svg" width="100%" alt="Terminal com o contato de Lucas Spinola: lucasspinola3@gmail.com, linkedin.com/in/lucasspinola3, Lattes e ORCID" />
