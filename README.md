@@ -19,19 +19,25 @@
 
 ## ~/sobre
 
-Desenvolvedor Full Stack e estudante de Engenharia de Computação na UFRN. Trabalho com Python/Django e Angular, e também com Java e Spring Boot, levando cada funcionalidade do modelo de dados e das APIs até a interface e a forma como ela roda em produção.
+DevOps e estudante de Engenharia de Computação na UFRN. Hoje, na Aiyra Engenharia de Dados, cuido dos ambientes de desenvolvimento, teste e produção com infraestrutura como código, das pipelines de CI/CD e do monitoramento das aplicações.
 
-Foram dois anos como desenvolvedor na Logap, criando interfaces em Angular e APIs RESTful em Django integradas a bancos relacionais, integrando serviços distribuídos com GraphQL, gRPC e RabbitMQ, e sustentando sistemas em produção de clientes do setor público, com correção de bugs, otimização de performance e entregas em times ágeis.
+Antes disso, fui responsável pela infraestrutura da inPACTA, a incubadora de empresas da ECT/UFRN, que sustenta MVPs de startups e ambientes de pesquisa usados por professores e alunos. Estruturei um cluster Proxmox VE de cinco nós com ZFS e containers LXC, trazendo para dentro dele servidores que antes rodavam isolados, entre eles um com GPU NVIDIA dedicada à pesquisa, cujo passthrough precisou ser preservado sem derrubar o trabalho de quem usava. Para parar de configurar ambiente na mão, criei um template Debian com Docker, agente de monitoramento e limites de log já prontos: um ambiente novo passou a sair de um único clone, já monitorado.
 
-Em paralelo, quatro anos de Iniciação Científica do CNPq em IA aplicada à educação. Criei um bot educacional no Discord com uma API de PLN em FastAPI, depois um assistente educacional em Angular e Django hospedado na Google Cloud e integrado ao SIGAA, e por fim um agente com IA generativa e RAG que identifica as dificuldades de cada estudante e recomenda conteúdos de apoio. A pesquisa rendeu três artigos publicados.
+Implantei o Zabbix 7.0 LTS com Grafana por cima, num dashboard único com todos os nós lado a lado e alertas por e-mail. Foi por ele que apareceram problemas que ainda não davam sinal, como um container de produção perto de lotar o disco e o ZFS consumindo memória sem limite. Também entraram cofre de senhas com Vaultwarden, acompanhamento de disponibilidade com Uptime Kuma, acesso às aplicações pelo Nginx Proxy Manager com certificados automáticos, backups no Proxmox Backup Server e deploy dos MVPs por pipelines de CI/CD no GitLab. A parte menos visível foi revisar os acessos servidor por servidor, conferindo chaves SSH, credenciais e permissões, e migrando as senhas para o cofre.
 
-Meu diferencial é a infraestrutura: fui responsável pelo ambiente da inPACTA, a incubadora de empresas da ECT/UFRN, que sustenta MVPs de startups e ambientes de pesquisa, com cluster Proxmox, containers Docker, pipelines de CI/CD no GitLab para o deploy dos MVPs e monitoramento com Zabbix e Grafana. Por isso escrevo código pensando em deploy, observabilidade e manutenção, e consigo investigar problemas que passam pela aplicação e pela infraestrutura ao mesmo tempo.
+Cheguei na infraestrutura vindo do desenvolvimento, e esse é meu diferencial: foram dois anos como desenvolvedor na Logap, com Angular no front, Django e Spring Boot no back, integração de serviços com GraphQL, gRPC e RabbitMQ, e sustentação de sistemas em produção de clientes do setor público. Por isso entendo o que a aplicação precisa da infraestrutura e consigo investigar problemas que passam pelas duas camadas ao mesmo tempo. Em paralelo, foram quatro anos de Iniciação Científica do CNPq em IA aplicada à educação, com um bot educacional no Discord, uma plataforma integrada ao SIGAA e três artigos publicados.
 
 ## ~/stack
 
 <div align="center">
 
-**Backend**
+**Infraestrutura e DevOps**
+
+<img src="https://skillicons.dev/icons?i=linux,debian,docker,gitlab,git,grafana,nginx,gcp&theme=dark" alt="Linux, Debian, Docker, GitLab, Git, Grafana, Nginx, Google Cloud" />
+
+<img src="./assets/icons-infra.svg" alt="Proxmox VE, OpenZFS, LXC, Zabbix, Nginx Proxy Manager, Uptime Kuma, Vaultwarden" />
+
+**Backend e Dados**
 
 <img src="https://skillicons.dev/icons?i=py,django,fastapi,java,spring,postgres,redis,rabbitmq,graphql&theme=dark" alt="Python, Django, FastAPI, Java, Spring Boot, PostgreSQL, Redis, RabbitMQ, GraphQL" />
 
@@ -39,13 +45,7 @@ Meu diferencial é a infraestrutura: fui responsável pelo ambiente da inPACTA, 
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=angular,ts,html,css,bootstrap,react&theme=dark" alt="Angular, TypeScript, HTML, CSS, Bootstrap, React" />
-
-**DevOps e Infraestrutura**
-
-<img src="https://skillicons.dev/icons?i=docker,gitlab,git,linux,grafana,gcp&theme=dark" alt="Docker, GitLab, Git, Linux, Grafana, Google Cloud" />
-
-<img src="./assets/icons-infra.svg" alt="Proxmox VE, OpenZFS, LXC, Zabbix, Nginx Proxy Manager, Uptime Kuma, Vaultwarden" />
+<img src="https://skillicons.dev/icons?i=angular,ts,react&theme=dark" alt="Angular, TypeScript, React" />
 
 </div>
 
